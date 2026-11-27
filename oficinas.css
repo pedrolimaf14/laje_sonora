@@ -16,8 +16,10 @@
     --fonte-texto: "Archivo", Arial, sans-serif;
 }
 
+
+
 body {
-    background: var(--concreto);
+    background-color: var(--concreto);
     color: var(--tinta);
     font-family: var(--fonte-texto);
     font-size: 17px;
@@ -32,35 +34,34 @@ h1, h2, h3 {
     font-family: var(--fonte-cartaz);
     font-weight: 900;
     line-height: 0.95;
-
 }
 
-.conteudo{
+.conteudo {
     max-width: 1200px;
     margin-inline: auto;
     padding-inline: 32px;
 }
 
-.topo{
+.topo {
     padding-block: 28px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.logo{
+.logo {
     font-family: var(--fonte-cartaz);
     font-size: 34px;
     font-weight: 900;
     text-decoration: none;
 }
 
-.menu{
+.menu {
     display: flex;
     gap: 36px;
 }
 
-.menu a{
+.menu a {
     font-weight: 600;
     text-decoration: none;
     padding-bottom: 4px;
@@ -71,34 +72,132 @@ h1, h2, h3 {
     border-bottom-color: var(--tinta);
 }
 
-.menu a.atual{
+.menu a.atual {
     border-bottom-color: var(--fita);
 }
-.rodape {
-     margin-top: 120px; background-color: var(--tinta); color: var(--concreto); padding-block: 56px; 
-    }
 
-.rodape-colunas { 
-    display: flex; gap: 40px;
- }
+.rodape {
+    margin-top: 120px;
+    background-color: var(--tinta);
+    color: var(--concreto);
+    padding-block: 56px;
+}
+
+.rodape-colunas {
+    display: flex;
+    gap: 40px;
+}
 
 .rodape-coluna {
-     flex: 1;
-     }
+    flex: 1;
+}
 
 .rodape h4 {
-     font-family: var(--fonte-cartaz); font-size: 28px; color: var(--fita); margin-bottom: 12px; 
-    }
+    font-family: var(--fonte-cartaz);
+    font-size: 28px;
+    color: var(--fita);
+    margin-bottom: 12px;
+}
 
-.foto{
-    background: var(--concreto-escuro);
+.foto {
+    background-color: var(--concreto-escuro);
 }
-.foto-azul{
-    background: var(--caixa-dagua);
+
+.foto-azul {
+    background-color: var(--caixa-dagua);
 }
-.foto-amarela{
-    background: var(--fita);
+
+.foto-amarela {
+    background-color: var(--fita);
 }
-.foto-tinta{
-    background: var(--tinta);
+
+.foto-tinta {
+    background-color: var(--tinta);
+}
+
+.titulo-pagina {
+    font-size: 160px;
+    margin-top: 24px;
+}
+
+.subtitulo-pagina {
+    font-size: 22px;
+    max-width: 640px;
+    margin-top: 16px;
+}
+
+.filtros {
+    margin-top: 48px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filtro {
+    border: 2px solid var(--tinta);
+    padding: 8px 18px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.filtro.ativo {
+    background-color: var(--tinta);
+    color: var(--branco);
+}
+
+.lista {
+    margin-top: 40px;
+}
+
+.oficina {
+    padding-block: 32px;
+    border-top: 3px solid var(--tinta);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.oficina .foto {
+    width: 240px;
+    height: 170px;
+    flex-shrink: 0;
+}
+
+.oficina-texto {
+    flex: 1;
+}
+
+.oficina h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.etiquetas {
+    margin-top: 16px;
+    display: flex;
+    gap: 8px;
+}
+
+.etiqueta {
+    background-color: var(--branco);
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.oficina-detalhes {
+    width: 220px;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.oficina-detalhes strong {
+    font-size: 17px;
+}
+
+.oficina-detalhes a {
+    margin-top: 10px;
+    font-weight: 700;
 }
